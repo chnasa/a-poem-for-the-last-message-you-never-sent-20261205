@@ -3,13 +3,13 @@
 
 Deterministic: no network, no randomness, no wall clock. The poem is
 embedded in this program and written byte-for-byte on every run.
-Placeholder entry: variant v01 ("The Forty-Seventh Draft"); the
-coordinator swaps in the pairwise-tournament winner before submit.
+Entry: variant v02 ("Autocorrect"), winner of the 16-variant
+pairwise tournament (Swiss, 3.5 points, undefeated).
 """
 
 import os
 
-POEM = "The Forty-Seventh Draft\n\nI typed I'm sorry at 2:14 a.m.\nand deleted it forty-six times.\nThe phone kept the words anyway —\na small grey folder of almosts,\neach one starting I'm sorry, Mom,\neach one ending before the reason.\n\nThe cursor blinked. The screen went dark.\nI told myself she'd be asleep,\nthat morning would make it smaller,\nthat sorry is a word you say in person\nor not at all.\n\nThis morning the phone asked for its passcode\nlike nothing had happened.\nThe draft was still there, number forty-seven,\npatient as a dog at the door.\n\nSo here it is. I never sent it.\nYou're reading it anyway."
+POEM = "Autocorrect\n\nYou open the thread at midnight.\nHer name is still at the top,\nthe last message yours, from March:\na photo of a dog that wasn't yours.\n\nYou type I miss you.\nThe keyboard offers: you, your, yesterday.\nYou pick yesterday by accident\nand delete the whole line.\n\nYou type it again, slower.\nThe phone suggests: the rain, the rent, the road.\nAs if it knows better than you\nwhat a man is allowed to miss.\n\nYou press send on nothing.\nThe screen goes dark, and in the dark\nyour own face looks back at you,\na man arguing with a machine\nabout which word he means.\n\nThe message stays unsent.\nThe keyboard keeps the suggestion anyway:\nyou. You. You."
 
 
 def main() -> None:
